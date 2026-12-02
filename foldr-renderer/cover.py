@@ -35,6 +35,7 @@ def cover_fit(im,w,h,zoom=1.0,ox=0,oy=0):
 def render(ph, out, mode='whole'):
     back,paper,front=fur.masks(); K=4
     bx0,by0,bx1,by1=16*K-8,40*K-8,240*K+8,216*K+8
+    if mode=='front': bx0,by0,bx1,by1=16*K-4,90*K-4,240*K+4,216*K+4
     P=np.asarray(cover_fit(ph,bx1-bx0,by1-by0).convert('RGB')).astype(float)
     full=np.zeros((S,S,3)); full[by0:by1,bx0:bx1]=P
     img=Image.new('RGBA',(S,S),(0,0,0,0))

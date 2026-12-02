@@ -23,3 +23,17 @@ python3 cover.py   # writes photo-*.jpg (procedural demo photos) and cover-*.png
 `mode='whole'` (photo continues onto the back, parallax + shade) or
 `mode='front'` (back = average tint of the photo). Reuses `fur.py` masks,
 paper sheet, contact and drop shadows.
+
+## Smart folders
+
+```
+python3 smart.py   # smart-collage.png, smart-album.png, smart-docpeek.png
+```
+
+- `collage(photos)` — 2×2 grid of the newest photos for "Cover from contents".
+- `doc_peek(out)` — taller paper sheet showing the first page of a document.
+- Deadline states (`deadline-*.png`) = `cover.render(smart.solid(rgb), …, 'front')`
+  with calm / soon / today / overdue / done colours; the countdown sticker is
+  composited on top.
+
+`mode='front'` now maps the image to the front panel only (whole photo visible).
