@@ -37,3 +37,12 @@ python3 smart.py   # smart-collage.png, smart-album.png, smart-docpeek.png
   composited on top.
 
 `mode='front'` now maps the image to the front panel only (whole photo visible).
+
+## Kits & seasons
+
+```
+python3 kits.py   # kit-chrome/holo/tartan/gingham/snow/pumpkin.png + wallpaper.jpg
+```
+
+Procedural materials for the Y2K (chrome, holo), Old money (tartan), Cottagecore
+(gingham) kits and the Winter / Halloween seasons, rendered with `cover.render`.
